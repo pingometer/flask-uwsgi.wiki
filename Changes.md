@@ -1,7 +1,7 @@
 apt-get install uwsgi-plugin-python3
 --
 
-[uwsgi]
+```[uwsgi]
 socket = /var/run/flask-uwsgi/flask-uwsgi.sock
 base = /var/flask-uwsgi
 app = app
@@ -14,4 +14,4 @@ gid = 33
 die-on-term = true
 processes = 4
 threads = 2
-logger = file:/var/log/flask-uwsgi/flask-uwsgi.log
+logger = file:/var/log/flask-uwsgi/flask-uwsgi.log```
