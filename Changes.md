@@ -1,5 +1,4 @@
 apt-get install uwsgi-plugin-python3
--
 
 ```[uwsgi]
 socket = /var/run/flask-uwsgi/flask-uwsgi.sock
